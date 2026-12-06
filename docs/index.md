@@ -1,6 +1,6 @@
 # Tabnote Privacy Policy
 
-This policy covers Tabnote 2.9.5.0 for Windows, published by @sachin.
+This policy covers Tabnote for Windows, published by @sachin.
 
 Tabnote reads and edits the documents you open and searches the folders you
 select. These documents may contain personal information. Tabnote processes
